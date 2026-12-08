@@ -1,6 +1,6 @@
 const {chromium}=require('playwright');
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1350}});
-for(const [h,o] of [['krak-system.html','../The-Krak-System.pdf'],['krak-prompts.html','../The-Krak-Prompt-Pack.pdf']]){
+for(const [h,o] of [['krak-system.html','../The-Krak-System.pdf'],['krak-prompts.html','../The-Krak-Prompt-Pack.pdf'],['krak-prompts-bonus.html','../The-Krak-Prompt-Pack-BONUS.pdf']]){
  await p.goto('file://'+__dirname+'/'+h);await p.evaluate(()=>document.fonts.ready);
  await p.pdf({path:__dirname+'/'+o,width:'1080px',height:'1350px',printBackground:true});
  // overflow check

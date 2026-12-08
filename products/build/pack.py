@@ -1,5 +1,7 @@
 """The Krak Prompt Pack (free lead magnet). Writes krak-prompts.html."""
 from kit import *
+import sys
+BONUS = 'bonus' in sys.argv
 
 T = 'KRAK PROMPT PACK'
 P = []
@@ -50,7 +52,7 @@ S = [
 ]
 
 # ---------- cover ----------
-pg(f"""<div style="margin-top:120px" class="kick">Free · from Makonkrak</div>
+pg(f"""<div style="margin-top:120px" class="kick">{"Bonus · with The Krak System" if BONUS else "Free · from Makonkrak"}</div>
 <h1 style="font-size:140px;margin-top:26px">The Krak<br>Prompt<br>Pack.</h1>
 <div class="big" style="font-size:46px;max-width:760px">25 copy-paste AI prompts for building a side business in 20 minutes a day.</div>
 <div class="art" style="right:30px;bottom:80px">{fig_desk(500, 404)}</div>""")
@@ -93,12 +95,19 @@ for si, (title, sub, ps) in enumerate(S):
         cur += prompt(f'#{k:02d} · {lab.upper()}', tx); used += h
 flush()
 
-# ---------- upsell ----------
-pg(f"""<div style="margin-top:70px" class="kick">Want the whole system?</div><h1 style="font-size:110px">Prompts draft.<br>Systems ship.</h1>
+# ---------- closing page ----------
+if BONUS:
+    pg(f"""<div style="margin-top:70px" class="kick">You have both halves</div><h1 style="font-size:110px">Prompts draft.<br>The system ships.</h1>
+<p style="max-width:700px">Use these alongside <b>The Krak System</b>. Every page of the guide that says "prompt #" points to a card in this pack.</p>
+<div class="card glow" style="max-width:700px"><div class="lab">Start here</div><p style="color:#fff">Day 1 of the 30-day plan (guide page 23). Prompt #01 finds your 20 minutes.</p></div>
+<p class="muted" style="max-width:640px">Stay cracked.</p>
+<div class="art" style="right:40px;bottom:90px">{fig_crack(300, 358)}</div>""")
+else:
+    pg(f"""<div style="margin-top:70px" class="kick">Want the whole system?</div><h1 style="font-size:110px">Prompts draft.<br>Systems ship.</h1>
 <p style="max-width:700px">These prompts do the first draft. <b>The Krak System</b> tells you what to draft, on which day, and what to do with the numbers after.</p>
 <div class="card glow" style="max-width:700px"><div class="lab">The Krak System · $12</div><p style="color:#fff">29 pages · the one-lane method · the 6-part post · 1 idea → 5 posts · the offer ladder · the 4-number tracker · a day-by-day 30-day plan · screenshot-ready templates.</p></div>
 <p class="muted" style="max-width:640px">Link in bio. Stay cracked.</p>
 <div class="art" style="right:40px;bottom:90px">{fig_crack(300, 358)}</div>""")
 
-open('krak-prompts.html', 'w').write(doc('The Krak Prompt Pack by Makonkrak', P))
+open('krak-prompts-bonus.html' if BONUS else 'krak-prompts.html', 'w').write(doc('The Krak Prompt Pack by Makonkrak', P))
 print('pages', len(P), 'prompts', k)

@@ -16,6 +16,7 @@ pg(f"""<div style="margin-top:120px" class="kick">Makonkrak presents</div>
 <h1 style="font-size:150px;margin-top:26px">The Krak<br>System.</h1>
 <div class="big" style="font-size:50px;max-width:820px">Build a side business in 20 minutes a day.</div>
 <p style="max-width:640px">For people with a 9-to-5. No gurus, no 5 AM routine, no $2,000 course. One system, one page at a time.</p>
+<div class="card glow" style="max-width:560px;padding:22px 28px"><div class="lab">+ Bonus included</div><p style="color:#fff;font-size:28px">The Krak Prompt Pack: 25 copy-paste AI prompts</p></div>
 <div class="art" style="right:40px;bottom:90px">{fig_crack(440, 525)}</div>""")
 
 # ---------- how to use ----------
@@ -63,7 +64,7 @@ pg(f"""<div class="kick">Part 2 · One lane</div><h2>One audience. One problem. 
 <p>Most side hustles die from too many lanes: a TikTok, a newsletter, a dropshipping store and a course idea, all at 10%. Twenty minutes a day can carry <b>one</b> lane to 100%. It can't carry four to 25%.</p>
 <div class="card glow"><div class="lab">Your one-line lane</div><p style="font-size:34px;color:#fff">I help <b>[who]</b> <b>[get what]</b> without <b>[the pain they hate]</b>.</p></div>
 <p>Example: <i>"I help nurses on night shift meal-prep for the week without spending their day off cooking."</i> Specific enough that the right person thinks "that's me".</p>
-{do('Write your one line. Don\'t perfect it; you\'ll sharpen it after 10 posts. Use prompt #6 in the free Prompt Pack if you\'re stuck.')}""", 'PART 2')
+{do('Write your one line. Don\'t perfect it; you\'ll sharpen it after 10 posts. Use prompt #06 in your bonus Prompt Pack if you\'re stuck.')}""", 'PART 2')
 
 pg(f"""<div class="kick">Part 2 · One lane</div><h2>Finding your lane: 3 questions.</h2>
 <ol class="steps"><li><b>What do people already ask you about?</b> At work, in the group chat, at family dinners. That's proof someone values it.</li>
@@ -125,7 +126,7 @@ pg(f"""<div class="kick">Part 3 · The content engine</div><h2>1 idea → 5 post
 <tr><td><b>4. Thread</b></td><td>Hook as post 1, one line of reasoning per reply.</td></tr>
 <tr><td><b>5. Story</b></td><td>Just the "Do this", with a poll: "Did it?" yes/no.</td></tr></table>
 <p>Spread them over the week. Most of your audience misses most of your posts, so repeating an idea in a new format isn't spam; it's reach.</p>
-{do('Take your best Idea Bank line and draft all 5 formats in one sitting. Prompt #12 in the Prompt Pack does the first draft for you.')}""", 'PART 3')
+{do('Take your best Idea Bank line and draft all 5 formats in one sitting. Prompt #12 in your bonus Prompt Pack does the first draft for you.')}""", 'PART 3')
 
 pg(f"""<div class="kick">Part 3 · The content engine</div><h2>How often to post.</h2>
 <div class="row" style="margin-top:34px"><div class="card glow"><div class="lab">Minimum</div><p style="font-size:44px;color:#fff;font-family:IT">3 a week</p></div>
@@ -254,7 +255,7 @@ pg("""<div class="kick">Template · screenshot me</div><h2>One post, 6 parts</h2
 # ---------- close ----------
 pg(f"""<div style="margin-top:90px" class="kick">That's the system</div><h1 style="font-size:120px">Stay<br>cracked.</h1>
 <p style="max-width:620px">You don't need permission, a free weekend or a mentor with a car in the thumbnail. You need 20 minutes and the next page.</p>
-<div class="card glow" style="max-width:640px"><div class="lab">Free with this</div><p style="color:#fff">The Krak Prompt Pack: 25 copy-paste AI prompts that do the first draft of almost every page in this guide.</p></div>
+<div class="card glow" style="max-width:640px"><div class="lab">Your bonus</div><p style="color:#fff">The Krak Prompt Pack is in the same download: 25 copy-paste AI prompts that do the first draft of almost every page in this guide.</p></div>
 <p class="muted" style="max-width:640px;font-size:24px">Not financial advice. No income is promised or implied. Results depend on your work, your market and time.</p>
 <div class="art" style="right:40px;bottom:90px">{fig_walk(300, 430)}</div>""")
 
