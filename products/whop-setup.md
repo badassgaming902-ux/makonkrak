@@ -13,7 +13,7 @@ Business: **Makonkrak** `biz_mdny4dh2KOaxq5` (whop.com/makonkrak)
 | Business banner (3000x1000) | `whop/banner-business.png` | |
 | Product gallery banners (1920x1080) | `whop/banner-krak-system.png`, `whop/banner-krak-starter.png` | |
 | Website app | `app_PnSIcVqOd1TvPB` → makonkrak.whop.site | |
-| Site build (preview, not live) | `apbu_dY2e8wMxmRAk1` | |
+| Site build (LIVE since 2026-12-08) | `apbu_dY2e8wMxmRAk1` | https://makonkrak.whop.site |
 
 Untouched: THE UNHIRED COMPANY (`prod_9VqzIV654adAS`) and its Chat, Forums, Content and Files sections. It is not shown on the new site.
 
@@ -22,7 +22,7 @@ Untouched: THE UNHIRED COMPANY (`prod_9VqzIV654adAS`) and its Chat, Forums, Cont
 1. **Krak Starter → Files section "Krak Starter PDF"**: upload `Krak-Starter-FREE.pdf`.
 2. **The Krak System → Files section "The Krak System PDFs"**: upload `The-Krak-System.pdf` and `The-Krak-Prompt-Pack-BONUS.pdf`.
 3. Test both with a second email: claim the free one, buy the $12 one, and check the files show up.
-4. Then say "go live" and the site build gets promoted.
+4. Done: the site is live.
 
 ## Notes
 
