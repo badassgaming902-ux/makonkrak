@@ -27,5 +27,5 @@ Untouched: THE UNHIRED COMPANY (`prod_9VqzIV654adAS`) and its Chat, Forums, Cont
 ## Notes
 
 - The CLI must run with its own placeholder key, `WHOP_API_KEY=apik_makonkrakproxy_placeholder`. The old placeholder is cached to Halfdone in `~/.config/whop/api-key-accounts.json`.
-- The business description on Whop still describes The Unhired Company. Change it in Settings if Makonkrak should lead with The Krak System.
+- The business description leads with The Krak System (rewritten 2026-12-08). UNHIRED is still sold but sits below it on the store page.
 - Rebuild the PDFs: `cd products/build && python3 guide.py && python3 pack.py bonus && python3 starter.py && node render.js` (pass `REMEASURE=1` to pack.py after editing prompt text).
