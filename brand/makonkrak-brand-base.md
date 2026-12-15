@@ -12,7 +12,7 @@ Locked 2026-12-15. Every reel, product, caption and visual answers to the senten
 **Krak = the cracks in the system.** The lunch break, the commute, the 20 minutes before bed, the Sunday evening. The system can't fill every second, so the cracks are where you build.
 
 - **"Stay cracked."** Keep finding the cracks, and don't let the system seal you back in. This sign-off ends every reel and caption.
-- **"The Krak System":** the system you build inside the cracks of theirs.
+- **"The Crack Protocol":** the system you build inside the cracks of theirs (the paid product).
 
 ## 2. Who it's for (and who it isn't)
 
@@ -97,7 +97,7 @@ Shows the machine. Ends with a question, no product push (the CTA is "follow").
 - Why you're too tired at 7 PM (it isn't you)
 
 ### CRACK: one trick to take something back
-One usable, specific move. The core format, built to be saved. CTA is **Krak Starter (free)**.
+One usable, specific move. The core format, built to be saved. CTA is **The First Crack (free)**.
 - The lunch-break 20 *(test reel 01)*
 - The commute crack: 40 min × 260 workdays ≈ 173 h a year
 - Notifications off at 6 PM: the one setting
@@ -105,7 +105,7 @@ One usable, specific move. The core format, built to be saved. CTA is **Krak Sta
 - Calendar-block your own 20 minutes like it's a meeting
 
 ### BUILD: what to do inside the cracks
-Pulled straight from The Krak System's chapters. CTA is **The Krak System ($12)**, with the red-eyes shot.
+Pulled straight from The Crack Protocol's five cracks (Time, Lane, Signal, Offer, Run). CTA is **The Crack Protocol ($19)**, with the red-eyes shot.
 - One lane: one audience, one problem, one platform
 - 1 idea → 5 posts (the content engine)
 - Your first $10 offer
@@ -138,8 +138,8 @@ Pulled straight from The Krak System's chapters. CTA is **The Krak System ($12)*
 
 | Step | Product | Role | Where it's pitched |
 |---|---|---|---|
-| Free | **Krak Starter**, to be reframed as *"Find your first crack"*: a 1-page time audit + the 5 prompts | Email/lead, proof | CRACK reels |
-| $12 | **The Krak System** (+ 25-prompt bonus) | The core product: "build your system in the cracks of theirs" | BUILD reels, red-eyes shot |
+| Free | **The First Crack**: 7 days, 20 min a day. The 168-hour math, the time audit, the five cracks, 3 prompts | Email/lead, proof | CRACK reels |
+| $19 | **The Crack Protocol** (+ The Krak Prompts, 25 prompts) | The core product: 30 days from one line to a first offer live | BUILD reels, red-eyes shot |
 | — | **UNHIRED** | Doesn't fit the sentence as it stands. **Decision needed:** fold it into the ladder or retire it. | Not pitched |
 
 - One product mention per caption, always "link in bio", never a URL in comments.
@@ -157,12 +157,12 @@ Pulled straight from The Krak System's chapters. CTA is **The Krak System ($12)*
   Free: find your first crack ↓
   ```
 - **Profile picture:** THE KRAK close-up, red crack glowing, red pupils (v2 with suit).
-- **Highlights:** EXPOSE · CRACKS · BUILD · THE SYSTEM ($12) · FREE. Covers are black, with one white hand-drawn icon and a red crack.
+- **Highlights:** START HERE · THE PROTOCOL · THE MATH · THE KRAK. Covers are black circles with handwriting, a red marker word and a red crack.
 
 ## 10. What changes now
 
 1. **Shelve the 10 greyscale reels.** Re-skin only 3 into the new look: #09 "Your 9-to-5 is a system" (EXPOSE), #10 "20 min a day = 3 work weeks" (CRACK), #05 "Passive income isn't passive" (BUILD).
 2. **THE KRAK v2:** add the suit and the longer proportions, and open on a strange frame.
 3. **Batch 1 = 6 reels** (2 per pillar), in the order Expose, Crack, Build, Expose, Crack, Build.
-4. **Store:** reframe Krak Starter as "Find your first crack", and decide on UNHIRED.
+4. **Store:** done 2026-12-15. The First Crack (free) and The Crack Protocol ($19) are live; Krak Starter and The Krak System are hidden. UNHIRED is untouched.
 5. **Site:** headline becomes the locked sentence, and @itsmakonkrak is added.
