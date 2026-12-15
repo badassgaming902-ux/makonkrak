@@ -406,7 +406,7 @@
 
     "@vitejs/plugin-react": ["@vitejs/plugin-react@6.3.1", "", { "dependencies": { "@rolldown/pluginutils": "^1.1.1" }, "peerDependencies": { "@rolldown/plugin-babel": "^0.1.7 || ^0.2.0 || ^0.3.0", "babel-plugin-react-compiler": "^1.0.0", "oxc-transform-react": ">=0.152.0 <0.157.0", "vite": "^8.0.0" }, "optionalPeers": ["@rolldown/plugin-babel", "babel-plugin-react-compiler", "oxc-transform-react"] }, "sha512-kYc/mQZ8hnpFXNJXdrbm6kUbLya+V+Q5o3V2j06tR+4lVSyY9Pgx0eBw+eYTVseNUiMY2hr/3PM/EHVOYNKuHw=="],
 
-    "@whop/cli": ["@whop/cli@1.4.0", "", { "dependencies": { "@clack/prompts": "^1.5.1", "chalk": "5.4.1", "yaml": "2.8.3" }, "bin": { "whop": "dist/index.js" } }, "sha512-Q2Jk28DIq0z4h2admBAuVT7hNRD94lyNjXx/QAJjpHe3FAgj6AsbBnbaMpG14MoYhSPWQDFphabXijAipDwTBA=="],
+    "@whop/cli": ["@whop/cli@1.7.0", "", { "dependencies": { "@clack/prompts": "^1.5.1", "chalk": "5.4.1", "yaml": "2.8.3" }, "bin": { "whop": "dist/index.js" } }, "sha512-FosXAWsOZRHsW5TOf95TinM2bXvJUQ6QtbrqNNFVBqcdgmYOrrklqDjiXwAamiWR1k72Kc40vF4Y8RZN54llYw=="],
 
     "abort-controller": ["abort-controller@3.0.0", "", { "dependencies": { "event-target-shim": "^5.0.0" } }, "sha512-h8lQ8tacZYnR3vNQTgibj+tODHI5/+l06Au2Pcriv/Gmet0eaj4TwWH41sO9wnHDiQsEj19q0drzdWdeAHtweg=="],
 

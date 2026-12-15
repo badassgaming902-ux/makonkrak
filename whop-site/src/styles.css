@@ -1,18 +1,21 @@
 @import "tailwindcss";
 
-/* Direction: taken from the reels. Pure black room, glowing white figure,
-   white prompt cards. No colour accent: the glow is the accent. */
+/* Direction: THE KRAK reels. Charcoal paper, white handwriting, one red marker.
+   Red is rationed: the crack, the one marked word, the buy button. */
+@font-face { font-family: "Hand"; src: url("/fonts/arch.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Marker"; src: url("/fonts/marker.woff2") format("woff2"); font-display: swap; }
+
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Inter Tight", "Inter", ui-sans-serif, system-ui, sans-serif;
-  --color-paper: #050505;
-  --color-card: #111111;
-  --color-ink: #f2f2f2;
-  --color-muted: #9a9a9a;
-  --color-line: #2c2c2c;
-  --color-accent: #ffffff;
-  --color-accent-ink: #050505;
-  --radius-card: 0.75rem;
+  --font-hand: "Hand", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-marker: "Marker", "Hand", ui-sans-serif, system-ui, sans-serif;
+  --color-paper: #0b0b0c;
+  --color-card: #141415;
+  --color-ink: #ecebe8;
+  --color-muted: #8f8e92;
+  --color-line: #2e2d30;
+  --color-red: #e3142a;
+  --color-red-ink: #ffffff;
 }
 
 * { box-sizing: border-box; }
@@ -25,18 +28,42 @@ html {
   scroll-behavior: smooth;
 }
 
-body { margin: 0; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% 0%, #1d1d1f, transparent 70%),
+    var(--color-paper);
+}
 
-.glow-text { text-shadow: 0 0 28px rgb(255 255 255 / 0.28); }
-.glow-box { box-shadow: 0 0 34px rgb(255 255 255 / 0.16); }
-.btn-glow { box-shadow: 0 0 28px rgb(255 255 255 / 0.28); }
-.btn-glow:hover { box-shadow: 0 0 40px rgb(255 255 255 / 0.45); }
+/* film grain over everything, like the reels */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  opacity: 0.35;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .08 0'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>");
+}
 
-/* The "crack": a glowing line that draws itself under the hero headline. */
+.hand { font-family: var(--font-hand); text-transform: uppercase; letter-spacing: 0.01em; }
+.marker { font-family: var(--font-marker); color: var(--color-red); text-transform: none; }
+.tilt { transform: rotate(-0.6deg); }
+.tilt-r { transform: rotate(0.5deg); }
+.redline { box-shadow: 0 0 0 1px rgb(227 20 42 / 0.35), 0 0 40px rgb(227 20 42 / 0.12); }
+.btn-red { box-shadow: 0 0 30px rgb(227 20 42 / 0.35); }
+.btn-red:hover { box-shadow: 0 0 44px rgb(227 20 42 / 0.55); }
+
+/* the crack: a red hairline that draws itself down the hero */
 @keyframes draw { to { stroke-dashoffset: 0; } }
-.crack path { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 1.6s cubic-bezier(.6,0,.3,1) .3s forwards; }
+.crack path { stroke-dasharray: 1400; stroke-dashoffset: 1400; animation: draw 2.2s cubic-bezier(.6,0,.3,1) .2s forwards; }
+
+/* the eyes flicker once, then stay */
+@keyframes flicker { 0%, 62%, 66%, 100% { opacity: 1; } 64% { opacity: 0.15; } }
+.flicker { animation: flicker 6s steps(1) infinite; }
 
 @media (prefers-reduced-motion: reduce) {
   .crack path { animation: none; stroke-dashoffset: 0; }
+  .flicker { animation: none; }
   html { scroll-behavior: auto; }
 }
